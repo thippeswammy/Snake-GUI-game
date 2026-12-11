@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "repo": "Snake-GUI-game",
+  "updatedAt": "2026-12-11T18:20:55Z",
+  "items": [
+    {
+      "type": "video",
+      "src": "snake_gameplay.mp4",
+      "poster": "snake_gameplay.poster.webp",
+      "title": "Java Swing Snake GUI \u2014 Complete Gameplay",
+      "width": 1280,
+      "height": 720,
+      "duration": 37.8,
+      "hasAudio": true
+    },
+    {
+      "type": "image",
+      "src": "snake_screen_01.webp",
+      "title": "Snake GUI Game Board",
+      "width": 650,
+      "height": 672,
+      "fit": "contain"
+    }
+  ]
+}
